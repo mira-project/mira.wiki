@@ -8,7 +8,7 @@ This wiki is the main source of documentation for developers working with (or co
 | About MIRA                                    | Measurement tools                                                     | Setup Guide                                        | Technical Documentation                                     |
 |-----------------------------------------------|-----------------------------------------------------------------------|----------------------------------------------------|-------------------------------------------------------------|
 |                                               |                                                                       |                                                    |                                                             |
-| About MIRA                                    | Measurement tools                                                     | Setup Guide                                        | Technical Documentation                                     |
+| [About MIRA] (https://github.com/mira-project/mira/wiki/About-MIRA)                                    | Measurement tools                                                     | Setup Guide                                        | Technical Documentation                                     |
 | Introducing MIRA -  what is the project about | About the different tools we are using to measure Internet resilience | A step-by-step guide to install measurement probes | Detailed technical documentation on MIRA and its components |
 
 Questions or need help?
