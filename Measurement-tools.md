@@ -9,6 +9,9 @@ The _MIRA pod_ is a simple Raspberry Pi version 4 device with BalenaOS installed
 
 # Measurement target servers
 
-## How to install an NDT-server
+## How to install an NDT-server using docker
+
+Follow the instructions [here](https://www.measurementlab.net/blog/run-your-own-ndt-server/).
 
 ## How to install a RIPE Atlas anchor
+
