@@ -1,5 +1,7 @@
 Welcome to the **MIRA** project - Measuring Internet Resilience in Africa!
 
+![](https://github.com/mira-project/mira/blob/main/media/logo_small.png)
+
 This wiki is the main source of documentation for developers working with (or contributing to) the MIRA project.
 
 
