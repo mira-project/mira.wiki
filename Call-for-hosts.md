@@ -18,5 +18,5 @@ The MIRA Pod will perform speedtest and other types of measurements (ping, trace
 * The MIRA Pod is an active measurement tool and therefore does not carry any passive measurement. This means that it does not collect, inspect or analyse any ongoing traffic on the network.
 
 ## Contact information
-For any queries please send us an email at <mira_at_afrinic_dot_[Balena OS](https://www.balena.io/os/)net>
+For any queries please send us an email at <mira_at_afrinic_dot_net>
 
