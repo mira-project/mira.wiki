@@ -5,6 +5,8 @@ This project is a joint initiative between [AFRINIC](https://afrinic.net/) and t
 
 **Learn more about the Internet Society's [Measuring the Internet](https://www.internetsociety.org/issues/measurement/) project and the [AFRINIC Internet Measurement](https://afrinic.net/research/programmes/aim) program.**
 
+Read about the [MIRA project overview](https://pulse.internetsociety.org/wp-content/uploads/2021/05/Measuring-Internet-Resilience-in-Africa-EN-May2021.pdf).
+
 # Measuring Internet Resilience in Africa
 
 Internet resilience is the ability of a network to maintain an acceptable level of service at all times. The Internet is a “network of networks” and plays a critical role in society. The COVID-19 pandemic has demonstrated the importance of reliable Internet connectivity. However, not all countries have Internet infrastructure that is stable enough to provide an acceptable level of service to consumers 
