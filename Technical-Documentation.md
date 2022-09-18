@@ -83,5 +83,14 @@ Login to the server via SSH and run the following commands.
       ./scripts/compose build
       ./scripts/compose up -d
 
+1.4. Test the openBalena server
+
+* To confirm that everything is running correctly, try a simple request from the local machine to the server:
+
+       curl -k https://api.mydomain.com/ping
+       OK
+
+**Congratulations!** The openBalena server is up and running. The next step is to setup the local machine to use the server, provision a device and deploy a small project.
+
 
 
