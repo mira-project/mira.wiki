@@ -1,0 +1,1 @@
+This page briefly explains preparation of Murakami to run on MIRA Pod
