@@ -4,7 +4,7 @@
 
 By default, the CLI targets the balenaCloud servers at balena-cloud.com and needs to be configured to target the openBalena server instead. Add the following line to the CLI's configuration file, replacing "mydomain.com" with the domain name of the openBalena server:
 
-        balenaUrl: 'mydomain.com'
+        balenaUrl: 'miraproject.org'
 
 The CLI configuration file can be found at: ~/.balenarc.yml
 
