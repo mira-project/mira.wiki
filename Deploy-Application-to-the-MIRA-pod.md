@@ -22,4 +22,64 @@ At any time, the server can be queried for all the applications it knows about w
 
          balena fleets
 
+### Step 4: Provision a new device
 
+Once we have an application, it’s time to start provisioning devices. To do this, first, download a balenaOS image from [balena.io](https://balena.io/os/#download). Pick the development image that is appropriate for your device.
+
+Unzip the downloaded image and use the balena CLI to configure it:
+
+      balena os configure ~/Downloads/raspberrypi3-2.103.1+rev1-v14.0.14.img --fleet MiraPod
+
+Flash the configured image to an SD card using [Etcher](https://balena.io/etcher). Insert the SD card into the device and power it on. The device will register with the openBalena server and after about two minutes will be respectable:
+
+         balena devices
+
+### Deploy a project
+
+Application release images are built on the local machine using the balena CLI. Ensure the root certificate has been correctly installed on the local machine, as discussed above.
+
+The docker-compose file is found here. Clone into a directory, cd into it then build and deploy the project with:
+
+        balena deploy myApp --logs
+
+The project will have been successfully built when a friendly unicorn appears in the terminal:
+
+
+
+
+
+
+			     \
+			      \\
+			       \\
+			        >\/7
+			    _.-(6'  \
+			   (=___._/` \
+			        )  \ |
+			       /   / |
+			      /    > /
+			     j    < _\
+			 _.-' :      ``.
+			 \ r=._\        `.
+			<`\\_  \         .`-.
+			 \ r-7  `-. ._  ' .  `\
+			  \`,      `-.`7  7)   )
+			   \/         \|  \'  / `-._
+			              ||    .'
+			               \\  (
+			                >\  >
+			            ,.-' >.'
+			           <.'_.''
+
+This command packages up the local directory, creates a new Docker image from it and pushes it to the openBalena server. In turn, the server will deploy it to all provisioned devices and within a couple of minutes, they will all run the new release. Logs can be viewed with:
+
+       balena logs <device ID> --tail
+
+## Next steps
+* Try out [local mode](https://www.balena.io/docs/learn/develop/local-mode), which allows you to build and sync code to your device locally for rapid development.
+* Develop an application with [multiple containers](https://www.balena.io/docs/learn/develop/multicontainer) to provide a more modular approach to application management.
+* Manage your device fleet with the use of [configuration](https://www.balena.io/docs/learn/manage/configuration/) and [environment](https://www.balena.io/docs/learn/manage/serv-vars/) variables.
+* Explore our [example projects](https://balena.io/blog/tags/etcher-featured/) to give you an idea of more things you can do with balena.
+* If you find yourself stuck or confused, help is just [a click away](https://www.balena.io/support).
+* Pin selected devices to selected code releases using [sample scripts](https://github.com/balena-io-examples/staged-releases).
+* To change the superuser password after setting the credentials, follow this [forum post](https://forums.balena.io/t/upate-superuser-password/4738/6).
