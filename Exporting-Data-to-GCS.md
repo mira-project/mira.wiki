@@ -7,5 +7,16 @@ In this guide, we assume that Google Cloud Storage is the storage platform of yo
 
 The creation of the bucket, dataset and BigQuery schema can be automated using [this](https://github.com/m-lab/murakami/blob/main/docs/GCLOUD-DEMO.md) guide
 
-To run the scripts found in Murakami's `utilities/` folder, do the following:
-* To Create the BigQuery dataset type
+To run the scripts found in [Murakami's](https://github.com/m-lab/murakami) `utilities/` folder, do the following:
+* To Create the BigQuery dataset type following command in the CLI (Assuming you have already set up gsutil on your client machine):
+
+        cd utilities/
+        ./setup_bq.sh <project-name> <bucket-name> <dataset-name>
+
+* To load data from thr bucket into BigQuery tables, run the following
+
+       ./bq_load_murakami.sh <project-name> <bucket-name> <dataset-name>
+
+* To
+
+        
