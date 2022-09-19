@@ -17,6 +17,10 @@ To run the scripts found in [Murakami's](https://github.com/m-lab/murakami) `uti
 
        ./bq_load_murakami.sh <project-name> <bucket-name> <dataset-name>
 
-* To
+* To provision new Murakami devices in your Balena Cloud fleet, run the following command:
+      
+       ./setup_balena_device.sh <project-name> <bucket-name> <dataset-name>
+
+**Note:** It requires the balena-cli to be installed and authorized. Run each time a new device needs to be added to a fleet.
 
         
