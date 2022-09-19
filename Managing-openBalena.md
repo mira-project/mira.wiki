@@ -11,3 +11,7 @@ Please follow [this](https://www.balena.io/docs/reference/balena-cli/#table-of-c
 2. To view the list of fleets / details of a particular fleet
 
          balena fleets / balena fleet MiraPod
+
+3. to view the list of devices / details of a particular device
+
+         balena devices / balena device <device ID>
