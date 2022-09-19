@@ -15,3 +15,15 @@ In the `docker-compose.yml` file, we have used [this]() prebuilt image described
 
 * [Register](https://atlas.ripe.net/apply/swprobe/) the probe with your public key. After the registration is manually processed, you'll see your new probe in your account. probe.
 
+
+## Auto Update
+
+Use this recipe for auto-updating the docker container.
+
+        docker run --detach --restart=always -v /var/run/docker.sock:/var/run/docker.sock --name watchtower containrrr/watchtower --cleanup --label-enable
+
+Then start the RIPE Atlas container with argument --label=com.centurylinklabs.watchtower.enable=true.
+
+## Backup
+
+All the config files are stored at /var/atlas-probe. Just backup it.
