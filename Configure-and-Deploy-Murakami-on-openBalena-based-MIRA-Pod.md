@@ -117,7 +117,7 @@ Follow [this](https://github.com/m-lab/murakami/blob/main/docs/CONFIGURING-MURAK
 
 For example, to enable NDT7 test using Balena fleet/device variables, run:
 
-      balena env add 
+      balena env add MURAKAMI_TESTS_NDT7_ENABLED 1 --fleet MiraPod
 
 ## Updating Murakami
 
