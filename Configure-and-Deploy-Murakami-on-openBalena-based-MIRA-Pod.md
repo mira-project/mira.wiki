@@ -111,6 +111,14 @@ Then kick off a container build for your Balena Cloud project:
 
 The `-c` flag tells Balena to not use previously cached container layers.
 
+## Configuring Murakami
+
+Follow [this](https://github.com/m-lab/murakami/blob/main/docs/CONFIGURING-MURAKAMI.md) guide to configure Murakami tests
+
+For example, to enable NDT7 test using Balena fleet/device variables, run:
+
+      balena env add 
+
 ## Updating Murakami
 
 For Balena Cloud fleet deployments, update your Murakami installations by:
