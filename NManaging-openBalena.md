@@ -1,0 +1,1 @@
+This document provides common commands for administering openbalena.
