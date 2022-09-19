@@ -28,7 +28,7 @@ There are different ways setup murakami on openBalena:
 * Building your own image
 * Using Docker images from DockerHub by M-Lab
 
-In this guide, we built our image using this guide and then used the image as defined in the docker-compose file in this repository. 
+In this guide, we built our image using [this](https://github.com/m-lab/murakami/blob/main/docs/BUILD.md#building-murakami-container-images) guide and then used the image as defined in the docker-compose file in this repository. 
 However, if you prefer building your on images, follow this guide.
 Deployment of applications to openBalena has already been covered here. 
 We will now focus on configuring Murakami on openBalena.
