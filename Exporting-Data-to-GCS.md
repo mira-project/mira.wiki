@@ -1,11 +1,9 @@
 In this guide, we assume that Google Cloud Storage is the storage platform of your choice. Follow the following steps to send data to a GCS bucket.
 
-## Step 1: Create a GCS Account for your Project
-## Step 2: Create a project under your account
-## Step 3: Create a storage bucket
-## Step 4: Create a BigQuery Dataset that will house your tables
-
-The creation of the bucket, dataset and BigQuery schema can be automated using [this](https://github.com/m-lab/murakami/blob/main/docs/GCLOUD-DEMO.md) guide
+1. [Create](https://cloudone.trendmicro.com/docs/workload-security/gcp-account-create/) a GCS Account and a project to be used in your measurement Project
+3. [Create](https://cloud.google.com/storage/docs/creating-buckets#prereq-cli) a storage bucket
+4. Create a BigQuery Dataset that will house your tables
+* The creation of the bucket, dataset and BigQuery schema can be automated using [this](https://github.com/m-lab/murakami/blob/main/docs/GCLOUD-DEMO.md) guide
 
 To run the scripts found in [Murakami's](https://github.com/m-lab/murakami) `utilities/` folder, do the following:
 * To Create the BigQuery dataset type following command in the CLI (Assuming you have already set up gsutil on your client machine):
