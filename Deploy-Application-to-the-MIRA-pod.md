@@ -10,7 +10,7 @@ The CLI configuration file can be found at: ~/.balenarc.yml
 
 ### Step 2: Login to openBalena
 
-Run ``balena`` login, select Credentials and use the email and password specified during quickstart to login to the openBalena server. At any time, the balena whoami command may be used to check which server the CLI is logged in to.
+Run ``balena login``, select Credentials and use the email and password specified during quickstart to login to the openBalena server. At any time, the balena whoami command may be used to check which server the CLI is logged in to.
 
 ### Step 3 : Create an application
 
