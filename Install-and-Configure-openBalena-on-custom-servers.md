@@ -1,6 +1,6 @@
 This page describes how the MIRA pods are prepared to run [openBalena](https://www.balena.io/open/), an open-source version of balenaCloud. balenaCloud is the IoT fleet management platform for managing the MIRA pods. We start with the [installation documentation](https://www.balena.io/open/docs/getting-started) for openBalena. Thereafter, we will describe the setup of measurement probes to run on openBalena.
 
-**1.Installation of openBalena**
+**1.Installation of openBalena- Ubuntu 18 or 20**
 
 For detailed and updated information, follow the documentation on the official page [HERE](https://www.balena.io/open/docs/getting-started). Otherwise, we will still provide the installation guide for the MIRA setup.
 
