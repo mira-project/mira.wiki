@@ -3,7 +3,7 @@
 The MIRA pods run a maximum of 6 tests a day to the following servers:
 * An NDT server in your country (if available)
 * Other NDT servers in Africa
-* RIPE Atlas software Probe
+* RIPE Atlas servers
 
 Here are the installation instructions:
 
