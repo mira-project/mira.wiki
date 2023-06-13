@@ -11,9 +11,9 @@ In the `docker-compose.yml` file, we have used [this]() prebuilt image described
 
 * Fetch the generated public key:
 
-         cat /var/atlas-probe/etc/probe_key.pub
+         cat /var/lib/balena/volumes/9_key_file/_data/probe_key.pub
 
-You can this by including this command in the `docker-compose.yml` file so that it runs during build. Alternatively, you can ssh into a device and run this command inside the Pod. Copy the public key to be required by the next step.
+You can do this by including this command in the `docker-compose.yml` file so that it runs during build. Alternatively, you can ssh into a device and run this command inside the Pod. Copy the public key to be required by the next step.
 
 * [Register](https://atlas.ripe.net/apply/swprobe/) the probe with your public key. After the registration is manually processed, you'll see your new probe in your account. probe.
 
